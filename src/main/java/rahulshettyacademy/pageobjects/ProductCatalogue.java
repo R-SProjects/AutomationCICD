@@ -26,7 +26,7 @@ public class ProductCatalogue extends AbstractComponents {
 	//By spinner=By.cssSelector("ngx-spinner-overlay");
 	By toast_Message=By.cssSelector(".toast-message");
 	public List<WebElement> getProductsList() {
-		waitForElementToDisappear(spinner);
+		
 		waitForElementToAppear(productsBy);
 		return products;
 	}
